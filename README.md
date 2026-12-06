@@ -1,6 +1,6 @@
 # Anime TV Extensions for Aniyomi
 
-This repository distributes the AnimeKai (English) and Anime-Sama (French, VF and VOSTFR) extensions for Android.
+This repository distributes the AnimeKai (English), AnimePahe (English), and Anime-Sama (French, VF and VOSTFR) extensions for Android.
 
 ## Add the repository
 
