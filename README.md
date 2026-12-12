@@ -16,7 +16,7 @@ Refresh **Browse → Extensions** in Aniyomi and update AnimeKai (Mizuyomi), Ani
 In Aniyomi, open **Settings → Browse → Extension repos**, add the URL below, then open **Browse → Extensions** to install a source.
 
 ```text
-https://raw.githubusercontent.com/TyranitarTar/AnimeTV-Aniyomi-Repo/repo/index.min.json
+https://raw.githubusercontent.com/TyranitarTar/Mizuyomi-Android/repo/index.min.json
 ```
 
 [Extension source and build instructions](https://github.com/TyranitarTar/Aniyomi-AppleTV/tree/codex/aniyomi-extensions/aniyomi)
